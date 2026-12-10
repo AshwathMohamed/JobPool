@@ -1,0 +1,6 @@
+w# name	command	seconds-allowed
+ok	echo hello world	5
+bad1	echo "disk full on 3"; exit 1	5
+bad2	echo "disk full on 7"; exit 1	5
+quiet	false	5
+hang	sleep 100	2
